@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 5.0.0**:
+- Upgrade to pac4j v6.2.2
+
 **Version 4.0.0**:
 - Upgrade to pac4j v5.1.4
 - Upgrade to Ratpack v1.9.0
